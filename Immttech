@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMT TECH</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00ffcc;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+color:#00ffcc;
+}
+
+.hero p{
+font-size:20px;
+color:#cbd5e1;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00ffcc;
+color:black;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+}
+
+.services{
+padding:50px 20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card h2{
+margin-bottom:10px;
+color:#00ffcc;
+}
+
+.about{
+padding:60px 20px;
+text-align:center;
+}
+
+.about h2{
+font-size:40px;
+margin-bottom:20px;
+color:#00ffcc;
+}
+
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+margin-top:40px;
+color:#94a3b8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">IMT TECH</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Welcome To IMT TECH</h1>
+
+<p>
+Technology • Flashing • FRP Unlock • Android Solutions
+</p>
+
+<a class="btn"
+href="https://youtube.com">
+Subscribe YouTube
+</a>
+
+</section>
+
+<section class="services">
+
+<div class="card">
+<h2>Android Flashing</h2>
+<p>Latest flashing tutorials and tools.</p>
+</div>
+
+<div class="card">
+<h2>FRP Unlock</h2>
+<p>New bypass methods and solutions.</p>
+</div>
+
+<div class="card">
+<h2>Phone Repair</h2>
+<p>Professional mobile repair solutions.</p>
+</div>
+
+<div class="card">
+<h2>Tech Updates</h2>
+<p>Daily technology news and secrets.</p>
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>About IMT TECH</h2>
+
+<p>
+IMT TECH is a technology platform focused on Android solutions,
+mobile flashing, FRP unlock tutorials and tech updates.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 IMT TECH - All Rights Reserved
+
+</footer>
+
+</body>
+</html>
